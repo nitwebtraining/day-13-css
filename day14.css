@@ -1,0 +1,35 @@
+.main{
+/* background-color: darkorchid; */
+/* width: 500px; */
+display: flex;
+}
+.item{
+    height: 100px;
+    width: 100px;
+    background-color: rgb(60, 184, 11);
+    border: 5px solid rgb(114, 250, 207);
+    font-size: 20px;
+    /* margin: auto; */
+}
+@media screen and (max-width:500px) and (min-width:400px) { 
+    .main{
+        background-color: red;
+        display: flex;
+        flex-direction: column;
+    }
+
+    
+}
+@media screen and (max-width:300px)  { 
+    .main{
+        background-color: rgb(4, 0, 255);
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    
+}
+
+/* animation round dew hobe w er moto and size choto boro hbe ,
+ media queary ekta div grid 4 clm oita media 2ta tab ekta phn grid hye jabe 2 abong 1 clm
+ favicon shikben */
